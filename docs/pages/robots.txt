@@ -1,1 +1,3 @@
-User-agent: *\nAllow: /\nSitemap: https://nercari.github.io/Nercari/sitemap.xml
+User-agent: *
+Allow: /
+Sitemap: https://nercari.github.io/Nercari/sitemap.xml
